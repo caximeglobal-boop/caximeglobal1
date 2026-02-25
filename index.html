@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caxime Global | Material de Empaque</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Montserrat',sans-serif}
+    body{background:#f5f6f8;color:#333}
+
+    /* NAV */
+    .nav{background:#374151;color:#fff;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+    .nav img{height:48px}
+    .nav a{color:#fff;text-decoration:none;font-weight:600}
+
+    /* HERO */
+    .hero{
+      background:linear-gradient(135deg,#ff6a00,#ff9f1c);
+      color:#fff;
+      padding:80px 20px;
+      text-align:center;
+    }
+    .hero h1{font-size:42px;font-weight:800;margin-bottom:16px}
+    .hero p{font-size:18px;max-width:760px;margin:0 auto 28px}
+
+    .btn{
+      background:#374151;
+      color:#fff;
+      padding:16px 28px;
+      border-radius:12px;
+      text-decoration:none;
+      font-weight:700;
+      display:inline-block;
+      transition:.25s;
+    }
+    .btn:hover{transform:scale(1.05);background:#111827}
+
+    /* SECTIONS */
+    .section{padding:60px 20px;max-width:1200px;margin:auto}
+    .section h2{text-align:center;margin-bottom:40px;font-size:32px}
+
+    /* PRODUCTS */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+    .card{
+      background:#fff;
+      padding:26px;
+      border-radius:18px;
+      box-shadow:0 10px 25px rgba(0,0,0,.08);
+      text-align:center;
+      transition:.25s;
+    }
+    .card:hover{transform:translateY(-6px)}
+    .card h3{margin-bottom:10px;color:#ff6a00}
+
+    /* CTA */
+    .cta{
+      background:#374151;
+      color:#fff;
+      text-align:center;
+      padding:70px 20px;
+    }
+    .cta h2{margin-bottom:20px}
+
+    /* WHATS FLOAT */
+    .whats{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      background:#25D366;
+      color:#fff;
+      padding:16px 20px;
+      border-radius:50px;
+      text-decoration:none;
+      font-weight:700;
+      box-shadow:0 10px 20px rgba(0,0,0,.25);
+      z-index:999;
+    }
+    .whats:hover{transform:scale(1.08)}
+
+    footer{background:#111827;color:#fff;text-align:center;padding:24px}
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <div class="nav">
+    <img src="Logo CAXIME GLOBAL.png" alt="Caxime Global">
+    <a href="#productos">Ver productos</a>
+  </div>
+
+  <!-- HERO ULTRA VENDEDOR -->
+  <section class="hero">
+    <h1>¡Somos Fabricantes de Material de Empaque!</h1>
+    <p>En Caxime Global ayudamos a empresas a reducir costos con stretch film, vitafilm, cintas y soluciones de empaque de alta calidad. Atención rápida y envíos confiables en todo México.</p>
+    <a class="btn" href="https://wa.me/526862357385?text=Hola,%20quiero%20cotizar%20material%20de%20empaque">COTIZAR POR WHATSAPP</a>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section id="productos" class="section">
+    <h2>Productos Más Vendidos</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Stretch Film</h3>
+        <p>Alta resistencia y excelente rendimiento para tarimas.</p>
+      </div>
+
+      <div class="card">
+        <h3>Vitafilm Grado Alimenticio</h3>
+        <p>Ideal para alimentos. Máxima transparencia y adherencia.</p>
+      </div>
+
+      <div class="card">
+        <h3>Cinta Canela y Transparente</h3>
+        <p>Sellado firme para cajas y embarques.</p>
+      </div>
+
+      <div class="card">
+        <h3>Etiquetas en Flexografía</h3>
+        <p>Personalización profesional para tu marca.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>¿Listo para bajar tus costos de empaque?</h2>
+    <p>Haz clic y recibe atención inmediata.</p>
+    <br>
+    <a class="btn" href="https://wa.me/526862357385?text=Hola,%20quiero%20informaci%C3%B3n">HABLAR AHORA</a>
+  </section>
+
+  <footer>
+    © 2026 Caxime Global — Soluciones inteligentes de empaque
+  </footer>
+
+  <!-- BOTON FLOTANTE -->
+  <a class="whats" href="https://wa.me/526862357385?text=Hola,%20quiero%20cotizar">WhatsApp</a>
+
+</body>
+</html>
